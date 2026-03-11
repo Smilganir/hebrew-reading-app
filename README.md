@@ -45,9 +45,15 @@ git push -u origin main
 
 To update the site after code changes: run `npm run build:netlify`, then drag the **`dist`** folder (or its full contents) to Netlify Drop again.
 
+## GitHub Pages (after push to GitHub)
+
+1. In your repo on GitHub go to **Settings → Pages**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Push the `main` branch (the repo includes a workflow that builds and deploys on every push).
+4. After the first push, wait a minute, then open: **https://Smilganir.github.io/hebrew-reading-app/** (or your username + repo name).
+
 ## Other free hosting
 
-- **GitHub Pages** – see above (needs Git or manual upload).
 - **Surge** – run `npx surge dist` and follow the prompts (one-time email signup).
 
 ## Tech stack
